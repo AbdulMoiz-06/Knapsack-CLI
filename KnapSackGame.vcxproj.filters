@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\GameMode Classes">
+      <UniqueIdentifier>{7678d833-34da-48d7-a040-7398182985b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameMode Classes">
+      <UniqueIdentifier>{a39241ac-7d14-4b5a-ac15-307663389675}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Sack Classes">
+      <UniqueIdentifier>{55d32f1a-e390-45f8-8291-d98db468be33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Sack Classes">
+      <UniqueIdentifier>{fdc2b34d-28c1-4190-8385-e51760323453}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Main Game">
+      <UniqueIdentifier>{0365388e-75f9-410b-a0bb-d89f9878401a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Item Classes">
+      <UniqueIdentifier>{05f9c2b5-5ba8-4ab7-98f2-a61f620b339c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Player Managing Classes">
+      <UniqueIdentifier>{890abecc-b511-4cbf-abfd-9d21a0d29df8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Item Classes">
+      <UniqueIdentifier>{eec49761-8d7d-4ea3-8dd9-be285061b6d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Player Managing Classes">
+      <UniqueIdentifier>{2d6f6f5e-05e4-41f5-a3c0-b5f8f292d6bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Helper Classes">
+      <UniqueIdentifier>{9ac5078e-3518-4486-993b-907ae62455d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Helper Classes">
+      <UniqueIdentifier>{152e663d-8ba2-4e8c-a370-5defe7985df0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="GameMode.cpp">
+      <Filter>Source Files\GameMode Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="DifficultMode.cpp">
+      <Filter>Source Files\GameMode Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="NormalMode.cpp">
+      <Filter>Source Files\GameMode Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="EasyMode.cpp">
+      <Filter>Source Files\GameMode Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="DifficultSack.cpp">
+      <Filter>Source Files\Sack Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="EasySack.cpp">
+      <Filter>Source Files\Sack Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="Sack.cpp">
+      <Filter>Source Files\Sack Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="NormalSack.cpp">
+      <Filter>Source Files\Sack Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source Files\Main Game</Filter>
+    </ClCompile>
+    <ClCompile Include="Item.cpp">
+      <Filter>Source Files\Item Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemMenuGenerator.cpp">
+      <Filter>Source Files\Item Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>Source Files\Player Managing Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="ScoreCard.cpp">
+      <Filter>Source Files\Player Managing Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="KnapSackGame.cpp">
+      <Filter>Source Files\Main Game</Filter>
+    </ClCompile>
+    <ClCompile Include="MaxHeap.cpp">
+      <Filter>Source Files\Helper Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="MinHeap.cpp">
+      <Filter>Source Files\Helper Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="Stack.cpp">
+      <Filter>Source Files\Helper Classes</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="DifficultMode.h">
+      <Filter>Header Files\GameMode Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="EasyMode.h">
+      <Filter>Header Files\GameMode Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="GameMode.h">
+      <Filter>Header Files\GameMode Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="NormalMode.h">
+      <Filter>Header Files\GameMode Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="DifficultSack.h">
+      <Filter>Header Files\Sack Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="EasySack.h">
+      <Filter>Header Files\Sack Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="Sack.h">
+      <Filter>Header Files\Sack Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="NormalSack.h">
+      <Filter>Header Files\Sack Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.h">
+      <Filter>Header Files\Item Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemMenuGenerator.h">
+      <Filter>Header Files\Item Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>Header Files\Player Managing Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="KnapSackGame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ScoreCard.h">
+      <Filter>Header Files\Player Managing Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="MaxHeap.h">
+      <Filter>Header Files\Helper Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="MinHeap.h">
+      <Filter>Header Files\Helper Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="Stack.h">
+      <Filter>Header Files\Helper Classes</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
